@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-11-28 16:06 UTC
+Last update: 2026-11-29 16:11 UTC
 
-- [AI Code Review and the Age of Autonomy with James Governor](https://vpetersson.com/podcast/s03e07/) — Hacker News
-- [Best Budget GPU for LLM: Buying Used, Consumer, and Older Pro Cards](https://www.gmicloud.ai/en/blog/best-budget-gpu-llm-used-consumer-cards) — Hacker News
-- [Show HN: Using Claude and Codex to beat the original Netflix Prize challenge](https://mquan.github.io/netflix_challenge/) — Hacker News
+- [Has Upended Math. Is Physics Next?](https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html) — Hacker News
+- [Can outsourcing companies survive AI?](https://www.tob.ba/) — Hacker News
+- [Attack policy selection can make monitor evaluations misleading](https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading) — Hacker News
 <!--END_HEARTBEAT-->
