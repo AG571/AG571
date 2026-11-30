@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-11-29 16:11 UTC
+Last update: 2026-11-30 20:09 UTC
 
-- [Has Upended Math. Is Physics Next?](https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html) — Hacker News
-- [Can outsourcing companies survive AI?](https://www.tob.ba/) — Hacker News
-- [Attack policy selection can make monitor evaluations misleading](https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading) — Hacker News
+- [Show HN: MergeLock – Zero-LLM PR gate that blocks coding-agent test sabotage](https://darkvectorcognition.ai/mergelock/) — Hacker News
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) — Hacker News
+- [Griffin by Tavus: The First AI to Pass the Video Turing Test](https://www.youtube.com/watch?v=_ZZrSujMl-E) — Hacker News
 <!--END_HEARTBEAT-->
