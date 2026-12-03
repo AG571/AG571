@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-02 04:19 UTC
+Last update: 2026-12-03 08:56 UTC
 
-- [Japanese govt talks of possibly restricting open weight models [pdf]](https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf) — Hacker News
-- [AgentGraph – A local-first graph of your online context for AI agents (MCP)](https://agentgraph.simonwa.de/) — Hacker News
-- [Safety-case-based pacing is not the right way to pace](https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the) — Hacker News
+- [RTK 1.3 – Rust CLI proxy that cuts LLM token usage](https://github.com/rtk-ai/rtk/releases/tag/v1.3.0) — Hacker News
+- [Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM](https://www.reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller/) — Hacker News
+- [Claude Ultra, Google AI Ultra are worth more than $10k a month at API prices](https://twitter.com/SemiAnalysis_/status/2128294227326926985) — Hacker News
 <!--END_HEARTBEAT-->
