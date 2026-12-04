@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-03 08:56 UTC
+Last update: 2026-12-04 15:52 UTC
 
-- [RTK 1.3 – Rust CLI proxy that cuts LLM token usage](https://github.com/rtk-ai/rtk/releases/tag/v1.3.0) — Hacker News
-- [Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM](https://www.reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller/) — Hacker News
-- [Claude Ultra, Google AI Ultra are worth more than $10k a month at API prices](https://twitter.com/SemiAnalysis_/status/2128294227326926985) — Hacker News
+- [Overclocker uses Claude to crack RTX 3050 – expose hidden 37.5 W VBIOS limit](https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit) — Hacker News
+- [Kurzgesagt: This AI Company Is Ripping Us Off / The Pain of Creation [video]](https://www.youtube.com/watch?v=_Jm620Z6wyo) — Hacker News
+- [Why cutting junior roles in the age of AI is a false economy](https://www.weforum.org/stories/artificial-intelligence/ai-impact-on-junior-roles-cutting-entry-level-jobs-false-economy) — Hacker News
 <!--END_HEARTBEAT-->
