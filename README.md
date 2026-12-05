@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-04 15:52 UTC
+Last update: 2026-12-05 16:18 UTC
 
-- [Overclocker uses Claude to crack RTX 3050 – expose hidden 37.5 W VBIOS limit](https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit) — Hacker News
-- [Kurzgesagt: This AI Company Is Ripping Us Off / The Pain of Creation [video]](https://www.youtube.com/watch?v=_Jm620Z6wyo) — Hacker News
-- [Why cutting junior roles in the age of AI is a false economy](https://www.weforum.org/stories/artificial-intelligence/ai-impact-on-junior-roles-cutting-entry-level-jobs-false-economy) — Hacker News
+- [Microsoft Patents AI That Can Rewrite Your Words Live – and Make Your Lips Match](https://www.computerworld.com/article/4244752/microsoft-files-patent-for-ai-that-can-alter-what-people-say-during-live-broadcasts.html) — Hacker News
+- [Show HN: Gojent – A small typed agent runtime for Go](https://gojent.com/) — Hacker News
+- [AI notetakers are spreading at work. The legal risks are growing](https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html) — Hacker News
 <!--END_HEARTBEAT-->
