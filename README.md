@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-05 16:18 UTC
+Last update: 2026-12-06 16:18 UTC
 
-- [Microsoft Patents AI That Can Rewrite Your Words Live – and Make Your Lips Match](https://www.computerworld.com/article/4244752/microsoft-files-patent-for-ai-that-can-alter-what-people-say-during-live-broadcasts.html) — Hacker News
-- [Show HN: Gojent – A small typed agent runtime for Go](https://gojent.com/) — Hacker News
-- [AI notetakers are spreading at work. The legal risks are growing](https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html) — Hacker News
+- [Economists study AI's effect on labour. Now it is coming for their jobs](https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da) — Hacker News
+- [Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups](https://github.com/aisyndicate-ch/victors-werkbank) — Hacker News
+- [Pleione: AI Playground with Community](https://getpleione.com/en) — Hacker News
 <!--END_HEARTBEAT-->
