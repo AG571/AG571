@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-06 16:18 UTC
+Last update: 2026-12-07 20:42 UTC
 
-- [Economists study AI's effect on labour. Now it is coming for their jobs](https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da) — Hacker News
-- [Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups](https://github.com/aisyndicate-ch/victors-werkbank) — Hacker News
-- [Pleione: AI Playground with Community](https://getpleione.com/en) — Hacker News
+- [Will AI mess my RTL? A snapshot-based approach to verifying AI-written RTL](https://arxiv.org/abs/2611.12712) — Hacker News
+- [Anthropic's CEO admits he never read leaked AI bill – and backs AI speed limits](https://thenewstack.io/amodei-frontier-ai-legislation/) — Hacker News
+- [Artex Is No Joke](https://ai-watch.live/event/fbi-psa-ai-attack-frameworks-artex-us-targets) — Hacker News
 <!--END_HEARTBEAT-->
