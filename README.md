@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-07 20:42 UTC
+Last update: 2026-12-08 19:28 UTC
 
-- [Will AI mess my RTL? A snapshot-based approach to verifying AI-written RTL](https://arxiv.org/abs/2611.12712) — Hacker News
-- [Anthropic's CEO admits he never read leaked AI bill – and backs AI speed limits](https://thenewstack.io/amodei-frontier-ai-legislation/) — Hacker News
-- [Artex Is No Joke](https://ai-watch.live/event/fbi-psa-ai-attack-frameworks-artex-us-targets) — Hacker News
+- [Google to pull Gemini Argon from AI Studio, route its API reqs to Carbon, 15 Dec](https://ournews.live/u/google-will-route-gemini-4-argon-api-requests-to-carbon-december-15) — Hacker News
+- [Why I worry about superhuman AI persuasion](https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion) — Hacker News
+- [The Epistemic Root of the Governance Problem](https://www.tauguard.ai/archont.html) — Hacker News
 <!--END_HEARTBEAT-->
