@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-08 19:28 UTC
+Last update: 2026-12-09 22:20 UTC
 
-- [Google to pull Gemini Argon from AI Studio, route its API reqs to Carbon, 15 Dec](https://ournews.live/u/google-will-route-gemini-4-argon-api-requests-to-carbon-december-15) — Hacker News
-- [Why I worry about superhuman AI persuasion](https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion) — Hacker News
-- [The Epistemic Root of the Governance Problem](https://www.tauguard.ai/archont.html) — Hacker News
+- [AI Is Creating a World of Thinkers and Think-Nots (PG)](https://paulgraham.com/writes.html) — Hacker News
+- [Vercel: Open-weight models went from 7% to 62% of AI Gateway tokens in 2026](https://vercel.com/blog/the-state-of-production-ai-in-2026) — Hacker News
+- [Longrun – Research towards robust AI alignment](https://longrun.com) — Hacker News
 <!--END_HEARTBEAT-->
