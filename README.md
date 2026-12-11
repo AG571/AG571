@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-09 22:20 UTC
+Last update: 2026-12-11 00:00 UTC
 
-- [AI Is Creating a World of Thinkers and Think-Nots (PG)](https://paulgraham.com/writes.html) — Hacker News
-- [Vercel: Open-weight models went from 7% to 62% of AI Gateway tokens in 2026](https://vercel.com/blog/the-state-of-production-ai-in-2026) — Hacker News
-- [Longrun – Research towards robust AI alignment](https://longrun.com) — Hacker News
+- [Ideogram 4.6 Dev: Open-Weights Image Editing Model](https://ideogram.ai/models/4.6-dev/) — Hacker News
+- [Recursive self-improvement and the pace of AI progress](https://www.anthropic.com/research/working-papers/2026-04) — Hacker News
+- [The Nuclear Policy Playbook for Derailing the AI Revolution](https://adamthierer.substack.com/p/the-nuclear-policy-playbook-for-derailing) — Hacker News
 <!--END_HEARTBEAT-->
