@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-11 00:00 UTC
+Last update: 2026-12-12 00:24 UTC
 
-- [Ideogram 4.6 Dev: Open-Weights Image Editing Model](https://ideogram.ai/models/4.6-dev/) — Hacker News
-- [Recursive self-improvement and the pace of AI progress](https://www.anthropic.com/research/working-papers/2026-04) — Hacker News
-- [The Nuclear Policy Playbook for Derailing the AI Revolution](https://adamthierer.substack.com/p/the-nuclear-policy-playbook-for-derailing) — Hacker News
+- [Dario Amodei Consults His Horse to Make Major Decisions](https://www.gadgetreview.com/ai-billionaire-dario-amodei-consults-reads-his-horses-facial-expressions-to-make-major-decisions) — Hacker News
+- [Types of AI-driven disempowerment, good and bad (Tyler Cowen)](https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html) — Hacker News
+- [OpenAI financials show its dependence on new model launches](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98) — Hacker News
 <!--END_HEARTBEAT-->
