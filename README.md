@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-13 22:46 UTC
+Last update: 2026-12-15 03:30 UTC
 
-- [OSAI Defense: AI Shouldn't Belong to Just a Few](https://osaidefense.org/) — Hacker News
-- [Show HN: Ponter – the all-hands AI assistant macOS should have shipped with](https://tryponter.com) — Hacker News
-- [Show HN: A live miniature of JFK airport with real planes](https://orbitnight.com/airport/) — Hacker News
+- [Information mutation across AI-agent communication architectures](https://www.nature.com/articles/s41598-026-77364-1) — Hacker News
+- [London protesters call for public control of AI privacy](https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands) — Hacker News
+- [Ccode (Open Source):A Lightweight AI Coding Workspace with Ollama,Claude,Codex](https://github.com/zhuzhuc/ccode) — Hacker News
 <!--END_HEARTBEAT-->
