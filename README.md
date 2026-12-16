@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-16 02:54 UTC
+Last update: 2026-12-16 17:54 UTC
 
-- [OSWorld 2.1](https://aireleasetracker.com/benchmark/osworld-2.1) — Hacker News
-- [Nepal's Proposed AI Data Centre Should Pay Rent in GPUs](https://www.jonathanclarke.ie/2026/12/10/nepal-ai-data-centre-should-pay-rent-in-gpus.html) — Hacker News
-- [Jina-Decision-v1: A General Decision Model That Leads on Security](https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/) — Hacker News
+- [World leaders warn of AI-driven catastrophe within months, possibly weeks](https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/) — Hacker News
+- [AI Writes the Code. Who Signs It? 2026 Review and 2027 Predictions](https://www.youtube.com/watch?v=rhvN4q8rD-s) — Hacker News
+- [Macrocosmos trains 30B-parameter model using only off-peak GPU capacity](https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/) — Hacker News
 <!--END_HEARTBEAT-->
