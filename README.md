@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-15 03:30 UTC
+Last update: 2026-12-16 02:54 UTC
 
-- [Information mutation across AI-agent communication architectures](https://www.nature.com/articles/s41598-026-77364-1) — Hacker News
-- [London protesters call for public control of AI privacy](https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands) — Hacker News
-- [Ccode (Open Source):A Lightweight AI Coding Workspace with Ollama,Claude,Codex](https://github.com/zhuzhuc/ccode) — Hacker News
+- [OSWorld 2.1](https://aireleasetracker.com/benchmark/osworld-2.1) — Hacker News
+- [Nepal's Proposed AI Data Centre Should Pay Rent in GPUs](https://www.jonathanclarke.ie/2026/12/10/nepal-ai-data-centre-should-pay-rent-in-gpus.html) — Hacker News
+- [Jina-Decision-v1: A General Decision Model That Leads on Security](https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/) — Hacker News
 <!--END_HEARTBEAT-->
