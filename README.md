@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-16 17:54 UTC
+Last update: 2026-12-17 14:15 UTC
 
-- [World leaders warn of AI-driven catastrophe within months, possibly weeks](https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/) — Hacker News
-- [AI Writes the Code. Who Signs It? 2026 Review and 2027 Predictions](https://www.youtube.com/watch?v=rhvN4q8rD-s) — Hacker News
-- [Macrocosmos trains 30B-parameter model using only off-peak GPU capacity](https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/) — Hacker News
+- [South Korea is offering free AI agents](https://all.adot.ai/) — Hacker News
+- [Programmers in crisis about AI coding](https://justin.searls.co/takes/2026-12-09-20h59m50s/) — Hacker News
+- [Google agrees $1B payout after switching Gemini on for kids](https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278) — Hacker News
 <!--END_HEARTBEAT-->
