@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-17 14:15 UTC
+Last update: 2026-12-18 13:46 UTC
 
-- [South Korea is offering free AI agents](https://all.adot.ai/) — Hacker News
-- [Programmers in crisis about AI coding](https://justin.searls.co/takes/2026-12-09-20h59m50s/) — Hacker News
-- [Google agrees $1B payout after switching Gemini on for kids](https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278) — Hacker News
+- [AI Companies Shrink Buybacks as Capex Soars and Investors Sour](https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour) — Hacker News
+- [CoreWeave Is Propping Up the A.I. Boom. What If It Collapses?](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html) — Hacker News
+- [Air the Musical [video]](https://www.youtube.com/watch?v=3y8FyhpVes0) — Hacker News
 <!--END_HEARTBEAT-->
