@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-18 13:46 UTC
+Last update: 2026-12-19 13:10 UTC
 
-- [AI Companies Shrink Buybacks as Capex Soars and Investors Sour](https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour) — Hacker News
-- [CoreWeave Is Propping Up the A.I. Boom. What If It Collapses?](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html) — Hacker News
-- [Air the Musical [video]](https://www.youtube.com/watch?v=3y8FyhpVes0) — Hacker News
+- [Muse Glimmer 1.5 Unsloth](https://unsloth.ai/docs/models/muse-glimmer) — Hacker News
+- [Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video](https://github.com/anbulang/video-ci-gates) — Hacker News
+- [Bend 2: a fast language that blocks AI mistakes via proof](https://github.com/bendlang/bend) — Hacker News
 <!--END_HEARTBEAT-->
