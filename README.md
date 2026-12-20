@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-19 13:10 UTC
+Last update: 2026-12-20 13:13 UTC
 
-- [Muse Glimmer 1.5 Unsloth](https://unsloth.ai/docs/models/muse-glimmer) — Hacker News
-- [Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video](https://github.com/anbulang/video-ci-gates) — Hacker News
-- [Bend 2: a fast language that blocks AI mistakes via proof](https://github.com/bendlang/bend) — Hacker News
+- [I passionately hate video tutorials](https://lenser.ai/videos.html) — Hacker News
+- [Show HN: A local audit of 14 days of AI agent sessions](https://8hats.ai/checkup) — Hacker News
+- [Researchers gave AI a fifth grade education. Could it pass eighth grade tests?](https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests) — Hacker News
 <!--END_HEARTBEAT-->
