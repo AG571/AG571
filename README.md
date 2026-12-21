@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-20 13:13 UTC
+Last update: 2026-12-21 16:48 UTC
 
-- [I passionately hate video tutorials](https://lenser.ai/videos.html) — Hacker News
-- [Show HN: A local audit of 14 days of AI agent sessions](https://8hats.ai/checkup) — Hacker News
-- [Researchers gave AI a fifth grade education. Could it pass eighth grade tests?](https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests) — Hacker News
+- [Show HN: Debug Detective – Build intuition for debugging production incidents](https://app.tbx.ai/debug-detective) — Hacker News
+- [Do Equities Reveal Market Expectations of Transformative AI?](https://davidreganconway.substack.com/p/do-equities-reveal-market-expectations) — Hacker News
+- [Deterministic 5.83MB Rust firewall for AI agents (2.87ms, 176-run benchmark)](https://sovereignops.ca/safety-benchmark) — Hacker News
 <!--END_HEARTBEAT-->
