@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-21 16:48 UTC
+Last update: 2026-12-22 14:56 UTC
 
-- [Show HN: Debug Detective – Build intuition for debugging production incidents](https://app.tbx.ai/debug-detective) — Hacker News
-- [Do Equities Reveal Market Expectations of Transformative AI?](https://davidreganconway.substack.com/p/do-equities-reveal-market-expectations) — Hacker News
-- [Deterministic 5.83MB Rust firewall for AI agents (2.87ms, 176-run benchmark)](https://sovereignops.ca/safety-benchmark) — Hacker News
+- [Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline](https://momentlanes.app/?example=hn-predictions-history) — Hacker News
+- [AI's Next New Thing Could Be an Old Idea](https://spectrum.ieee.org/recurrent-neural-network) — Hacker News
+- [PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials](https://socket.dev/blog/pymilvus-compromise) — Hacker News
 <!--END_HEARTBEAT-->
