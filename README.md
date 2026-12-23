@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-22 14:56 UTC
+Last update: 2026-12-23 14:49 UTC
 
-- [Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline](https://momentlanes.app/?example=hn-predictions-history) — Hacker News
-- [AI's Next New Thing Could Be an Old Idea](https://spectrum.ieee.org/recurrent-neural-network) — Hacker News
-- [PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials](https://socket.dev/blog/pymilvus-compromise) — Hacker News
+- [Show HN: TokenMire – Polymorphic edge tarpit for AI hacking agent](https://github.com/jmckinley/tokenmire) — Hacker News
+- [I spent three months investigating Pangram's false positives](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/) — Hacker News
+- [Show HN: HN Wrapped 2026](https://hn-wrapped.kadoa.com) — Hacker News
 <!--END_HEARTBEAT-->
