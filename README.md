@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-23 14:49 UTC
+Last update: 2026-12-24 14:47 UTC
 
-- [Show HN: TokenMire – Polymorphic edge tarpit for AI hacking agent](https://github.com/jmckinley/tokenmire) — Hacker News
-- [I spent three months investigating Pangram's false positives](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/) — Hacker News
-- [Show HN: HN Wrapped 2026](https://hn-wrapped.kadoa.com) — Hacker News
+- ["Be a Grothendieck "–On AI and Mathematics](https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/) — Hacker News
+- [A hijacked CI bot pushed a backdoored pymilvus 3.0.6 package to PyPI](https://www.strix.ai/blog/pymilvus-pypi-supply-chain-attack) — Hacker News
+- [I'm 17 and never liked coding. Thanks to AI, I have a job as an engineer](https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12) — Hacker News
 <!--END_HEARTBEAT-->
