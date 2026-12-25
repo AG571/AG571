@@ -27,9 +27,9 @@ Automating QA, moderation, and intelligent workflows.
 _Auto-updated daily from my AI Heartbeat_
 
 <!--START_HEARTBEAT-->
-Last update: 2026-12-24 14:47 UTC
+Last update: 2026-12-25 14:42 UTC
 
-- ["Be a Grothendieck "–On AI and Mathematics](https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/) — Hacker News
-- [A hijacked CI bot pushed a backdoored pymilvus 3.0.6 package to PyPI](https://www.strix.ai/blog/pymilvus-pypi-supply-chain-attack) — Hacker News
-- [I'm 17 and never liked coding. Thanks to AI, I have a job as an engineer](https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12) — Hacker News
+- [Show HN: A live tracker for BusyBeaver(6) holdouts](https://fireflysentinel.github.io/math/bb6/) — Hacker News
+- [A 2019 I2C Robotics Board, Revisited with AI Coding Agents](https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/) — Hacker News
+- [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native) — Hacker News
 <!--END_HEARTBEAT-->
